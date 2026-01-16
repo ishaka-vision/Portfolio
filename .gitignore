@@ -1,0 +1,7 @@
+# Git ignore file for portfolio project
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
